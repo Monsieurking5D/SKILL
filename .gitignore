@@ -1,0 +1,3 @@
+# Ignore tokens.css files
+tokens.css
+**/tokens.css
